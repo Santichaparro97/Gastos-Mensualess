@@ -26,7 +26,15 @@ alter publication supabase_realtime add table public.agenda_data;
 
 > **Nota:** la app usa la clave `user_key = 'convivio-shared'`, por lo que ambos usuarios comparten la misma fila.
 
-## Deploy
+## Cómo abrirla
+
+⚠️ **No abrir con doble clic en `index.html`.** El protocolo `file://` bloquea las conexiones a Supabase (Chrome marca cada archivo local como origen único). Tenés dos opciones:
+
+### Localmente (rápido para probar)
+
+Doble clic en `start.bat`. Lanza un servidor en `http://localhost:8765` y abre el navegador automáticamente. Requiere Python instalado (Windows 11 suele traerlo; si no, [python.org](https://python.org)).
+
+### En internet (para usarla con tu pareja)
 
 Cualquier hosting estático sirve. La forma más rápida con GitHub:
 
@@ -39,4 +47,5 @@ También sirve Netlify, Vercel, Cloudflare Pages, o abrir directamente el `index
 ## Archivos
 
 - `index.html` — la app completa (HTML + CSS + JS).
+- `start.bat` — lanza un servidor local para probar (necesario en Windows; el `file://` no funciona con Supabase).
 - `README.md` — este archivo.
